@@ -4,7 +4,12 @@ A 12-slide, full-screen editorial presentation in German. Built as a lightweight
 
 ## Run locally
 
-Serve the project root with any static web server, e.g. `python3 -m http.server 4173`.
+```sh
+npm install
+npm run dev
+```
+
+Vite serves the presentation at `http://localhost:5173`.
 
 ## Controls
 
